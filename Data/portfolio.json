@@ -1,0 +1,86 @@
+{
+  "personal": {
+    "fullName": "Tayler Usmar",
+    "headline": "Application & Web Developer",
+    "location": "Johannesburg, South Africa",
+    "currentRole": "3rd-Year BCAD Student",
+    "bio": "I'm a third-year Bachelor of Computer Science in Application Development student based in Johannesburg, South Africa. I love building software that is both functional and meaningful — turning ideas into creative, well-engineered applications one line of code at a time.",
+    "careerGoal": "Open to junior developer opportunities — particularly full-stack, C#/.NET, or front-end roles where I can keep learning and shipping real products.",
+    "tagline": "Open to opportunities"
+  },
+  "skills": [
+    { "name": "C#",            "category": "Language",         "proficiencyLevel": 4, "inProgress": false },
+    { "name": "Java",          "category": "Language",         "proficiencyLevel": 4, "inProgress": false },
+    { "name": "HTML5",         "category": "Markup",           "proficiencyLevel": 4, "inProgress": false },
+    { "name": "CSS3",          "category": "Styling",          "proficiencyLevel": 4, "inProgress": false },
+    { "name": "ASP.NET Core",  "category": "Framework",        "proficiencyLevel": 3, "inProgress": false },
+    { "name": "Windows Forms", "category": "Framework",        "proficiencyLevel": 4, "inProgress": false },
+    { "name": "Entity Framework Core", "category": "Framework","proficiencyLevel": 3, "inProgress": false },
+    { "name": "Bootstrap 5",   "category": "Framework",        "proficiencyLevel": 3, "inProgress": false },
+    { "name": "Git / GitHub",  "category": "Tool",             "proficiencyLevel": 4, "inProgress": false },
+    { "name": "GitHub Actions","category": "Tool",             "proficiencyLevel": 3, "inProgress": false },
+    { "name": "SQLite",        "category": "Database",         "proficiencyLevel": 3, "inProgress": false },
+    { "name": "xUnit",         "category": "Testing",          "proficiencyLevel": 3, "inProgress": false },
+    { "name": "Mobile App Dev","category": "Platform",         "proficiencyLevel": 2, "inProgress": true  },
+    { "name": "MS Office 365", "category": "Productivity",     "proficiencyLevel": 4, "inProgress": false }
+  ],
+  "projects": [
+    {
+      "name": "TaskFlow",
+      "tagline": "Full-stack project & task management with role-based access and live dashboards.",
+      "description": "A full-stack project and task management web app with role-based access (Admin, Project Manager, Developer), Kanban boards, multi-tenant organisations, live dashboard charts, and a full work-item audit trail. Built end-to-end with an ASP.NET Core MVC backend, EF Core over SQLite, Bootstrap 5 UI, Chart.js dashboards, and automated CI via GitHub Actions.",
+      "status": "Shipped",
+      "techStack": ["C#", "ASP.NET Core MVC", "EF Core", "SQLite", "Bootstrap 5", "Chart.js", "xUnit", "GitHub Actions"],
+      "gitHubUrl": "https://github.com/UsmarTayler/TaskFlow",
+      "liveUrl": null,
+      "highlights": [
+        "Role-based access control across three distinct user types",
+        "Multi-tenant organisations with isolated data",
+        "Drag-and-drop Kanban boards with live dashboard charts",
+        "Full audit trail on every work item",
+        "Automated build + test pipeline via GitHub Actions"
+      ]
+    },
+    {
+      "name": "Portfolio ChatBot",
+      "tagline": "The C# / WinForms chatbot you're talking to right now.",
+      "description": "A conversational Windows Forms chatbot that answers questions about me — my background, skills, and projects — driven by a JSON-configured portfolio data file and an intent-recognition layer built on keyword scoring. Designed for clean architecture (Models / Services / Forms), XML-documented public APIs, and a portfolio-themed dark UI.",
+      "status": "Shipped",
+      "techStack": ["C#", ".NET 8", "Windows Forms", "System.Text.Json"],
+      "gitHubUrl": null,
+      "liveUrl": null,
+      "highlights": [
+        "Intent-based conversation routing (not just keyword echo)",
+        "Portfolio content driven entirely by portfolio.json — no recompile needed",
+        "Clean separation of Models, Services, and Forms",
+        "Dark portfolio-themed UI with quick-action buttons"
+      ]
+    },
+    {
+      "name": "Budgeting App",
+      "tagline": "Personal finance tracker for income, expenses, and savings goals.",
+      "description": "A personal finance app to track income, expenses, and savings goals. Currently in active development — the goal is a clean, distraction-free budgeting experience with monthly overview charts and goal tracking.",
+      "status": "In Progress",
+      "techStack": ["C#", ".NET", "TBD"],
+      "gitHubUrl": null,
+      "liveUrl": null,
+      "highlights": [
+        "Income, expense, and savings goal tracking",
+        "Clean, distraction-free UX",
+        "Monthly overview charts (planned)"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "taylerusmar@gmail.com",
+    "linkedIn": "https://www.linkedin.com/in/tayler-usmar-b94a433b1/",
+    "gitHub": "https://github.com/UsmarTayler",
+    "website": null
+  },
+  "funFacts": [
+    "Currently learning 3 more languages on top of Java, C#, HTML, and CSS.",
+    "Based in Johannesburg, South Africa.",
+    "Loves building software that is both functional and meaningful.",
+    "Fast learner — strong adaptability is one of my core strengths."
+  ]
+}
