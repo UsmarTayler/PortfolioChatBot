@@ -6,6 +6,7 @@
 ![C#](https://img.shields.io/badge/C%23-12-9B4F96?style=flat-square&logo=csharp&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/UI-Windows%20Forms-0078D7?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![Build](https://github.com/UsmarTayler/PortfolioChatBot/actions/workflows/build.yml/badge.svg)
 
 ---
 
@@ -27,7 +28,17 @@ The bot classifies the user's input into one of ten intents (About, Skills, Proj
 
 ## Screenshots
 
-_Add screenshots of the running app here once you've captured them (e.g., `docs/screenshots/chat.png`)._
+**Launch screen** — header identity card, greeting from the bot, and the sidebar of quick actions.
+
+![Greeting screen](docs/screenshots/01-greeting.png)
+
+**Mid-conversation** — the bot answering "show me your projects" and "tell me about yourself" with structured, formatted responses pulled from `portfolio.json`.
+
+![Chat in progress](docs/screenshots/02-conversation.png)
+
+**Live demo** — quick-actions sidebar in motion: one-click buttons for About, Skills, Projects, Contact, plus Copy Email, Open GitHub, and Open LinkedIn.
+
+![Live demo](docs/screenshots/03-demo.gif)
 
 ## Tech Stack
 
@@ -60,10 +71,15 @@ PortfolioChatBot/
 │   ├── IChatService.cs      / ChatService.cs
 │   ├── IActivityLogger.cs   / ActivityLogger.cs
 │   └── Intent.cs
-└── Forms/
-    ├── MainForm.cs
-    ├── MainForm.Designer.cs
-    └── MainForm.resx
+├── Forms/
+│   ├── MainForm.cs
+│   ├── MainForm.Designer.cs
+│   └── MainForm.resx
+└── PortfolioChatBot.Tests/
+    ├── IntentRecognizerTests.cs
+    ├── ChatServiceTests.cs
+    ├── PortfolioServiceTests.cs
+    └── Fakes.cs
 ```
 
 **Flow of a single chat turn:**
@@ -106,6 +122,22 @@ Open `Data/portfolio.json` and edit:
 - `funFacts` — short strings the bot can volunteer on demand
 
 No recompile required — `portfolio.json` is copied to the output directory on every build and loaded at runtime.
+
+## Testing
+
+The solution ships with an xUnit test project (`PortfolioChatBot.Tests`) covering the three core services:
+
+- `IntentRecognizerTests` — asserts every intent category classifies its representative phrases, and that null / empty / gibberish input falls back to `Intent.Unknown`.
+- `ChatServiceTests` — uses hand-rolled fakes (no mocking library) to verify constructor guards, per-intent response content, and recogniser / logger integration.
+- `PortfolioServiceTests` — covers missing files, corrupt JSON, case-insensitive deserialisation, and the in-memory cache.
+
+Run the full suite from the repo root:
+
+```bash
+dotnet test PortfolioChatBot.sln -c Release
+```
+
+Every push and pull request to `main` runs the same command on GitHub Actions (`.github/workflows/build.yml`).
 
 ## Extending the bot
 

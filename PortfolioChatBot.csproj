@@ -20,4 +20,15 @@
     </Content>
   </ItemGroup>
 
+  <!-- Keep the test project's files out of the main assembly.
+       Without these excludes, the SDK's default **\*.cs glob would pull in
+       the test sources and their obj/**\*.AssemblyInfo.cs, causing
+       duplicate-attribute errors. -->
+  <ItemGroup>
+    <Compile Remove="PortfolioChatBot.Tests\**" />
+    <EmbeddedResource Remove="PortfolioChatBot.Tests\**" />
+    <None Remove="PortfolioChatBot.Tests\**" />
+    <Content Remove="PortfolioChatBot.Tests\**" />
+  </ItemGroup>
+
 </Project>
